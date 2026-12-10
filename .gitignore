@@ -8,5 +8,3 @@ node_modules/
 server/uploads/
 *.log
 
-# Frontend is not part of this backend repo
-client/
