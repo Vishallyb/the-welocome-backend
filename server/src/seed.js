@@ -7,7 +7,7 @@ import Product from './models/Product.js';
 import Client from './models/Client.js';
 
 const products = [
-  { name: 'Shampoo, Conditioner, Body Wash & Body Lotion', category: 'Core Liquid Amenities', description: 'Travel-size 30 ml liquid amenities in signature gold and white bottles.', featured: true, sortOrder: 1 },
+  { name: 'Core Liquid Amenities', category: 'Core Liquid Amenities', description: 'Shampoo, Conditioner, Body Wash & Body Lotion', featured: true, sortOrder: 1 },
   { name: 'Bath Soap', category: 'Bath Soap', description: 'Gentle and refreshing bath soaps, available with custom packaging.', featured: true, sortOrder: 2 },
   { name: 'Dry Guest Amenities', category: 'Dry Guest Amenities', description: 'Essential guest conveniences such as toothbrush, razor, comb and dental kit.', sortOrder: 3 },
   { name: 'Bulk & Refill Solutions', category: 'Bulk & Refill Solutions', description: 'High-volume amenities for seamless operations, including 5 L refill cans.', sortOrder: 4 },
