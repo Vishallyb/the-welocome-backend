@@ -75,6 +75,7 @@ The Vite dev server proxies `/api` to the Express server, so no CORS setup is ne
 | **Products** | Add / edit / delete products, set category, description, image URL, sort order, featured, visibility |
 | **Clients** | Add / edit / delete client brands with logo URL, sort order, visibility |
 | **Website Content** | Edit homepage text, header/footer branding, section images, buttons, contact details, and social links |
+| **Account** | Change the admin login email and password. If you forget the password, set `ADMIN_EMAIL` / `ADMIN_PASSWORD` in `server/.env` and run `npm run set-admin` inside `server` |
 | **Enquiries** | View every "Send Us an Enquiry" message, change status (new / contacted / closed), reply on WhatsApp, delete |
 
 Products in the **Amenity Pouch** category appear in the pouch section of the homepage;

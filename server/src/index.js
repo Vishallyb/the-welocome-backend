@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import authRoutes from './routes/auth.js';
 import publicRoutes from './routes/public.js';
 import adminRoutes from './routes/admin.js';
+import accountRoutes from './routes/account.js';
 
 const jwtSecret = process.env.JWT_SECRET || '';
 if (jwtSecret.length < 32 || /^(change-this|replace-with-)/i.test(jwtSecret)) {
@@ -26,6 +27,7 @@ app.use('/api/uploads', express.static(path.resolve(uploadsDirectory), {
 }));
 app.use('/api/auth', authRoutes);
 app.use('/api', publicRoutes);
+app.use('/api/admin/account', accountRoutes);
 app.use('/api/admin', adminRoutes);
 
 app.use((err, req, res, next) => {
